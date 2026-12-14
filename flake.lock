@@ -23,11 +23,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1794583463,
-        "narHash": "sha256-v/ErFziQ7igEQeQd0qB1t0YqYhfiaF8rzHvd/opf05Q=",
+        "lastModified": 1797259290,
+        "narHash": "sha256-GSv9VljoqBZY9RiUPTxxZ9F2R1K545JsUuIjtiuP490=",
         "owner": "inngest",
         "repo": "inngest.nix",
-        "rev": "6a8d5fdb83e48770b248e06918195f31e233dd33",
+        "rev": "48e19982e23382e38370ad6443f2a892f4238343",
         "type": "github"
       },
       "original": {
